@@ -1,4 +1,4 @@
-The Blueprints API has PATCH and POST options to create and update Blueprints. One of the options is to set an icon color for the blueprint. Below is a list of available color codes to set. These are internal color codes that relate to a HEX color. 
+The Blueprints API has `PATCH` and `POST` options to create and update Blueprints. One of the options is to set an icon color for the blueprint. Below is a list of available color codes to set. These are internal color codes that relate to a HEX color. 
 
 `red-500` Related Hex Code: `#e52d2e`
 
