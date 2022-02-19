@@ -1,1 +1,0 @@
-Additional documentation resources for the Kandji API 
