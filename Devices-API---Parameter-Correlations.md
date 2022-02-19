@@ -1,6 +1,6 @@
 ## Parameter ID <-> Name correlation 
 
-When leveraging the devices parameters endpoint `https://SubDomain.clients.us-1.kandji.io/api/v1/devices/deviceID/parameters/` or the devices status endpoint `https://SubDomain.clients.us-1.kandji.io/api/v1/devices/deviceID/status` a list of parameter IDs are returned. Here you can find a list to correlate those IDs to the parameter names. 
+When leveraging the devices parameters endpoint `/api/v1/devices/deviceID/parameters/` or the devices status endpoint `/api/v1/devices/deviceID/status` a list of parameter IDs are returned. Here you can find a list to correlate those IDs to the parameter names. 
 
 This list is meant to be easily copied & pasted as CSV data. 
 ```
