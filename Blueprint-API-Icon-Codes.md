@@ -1,523 +1,525 @@
 The following icons are able to be used as values for the `icon` field within a `CREATE` or `PATCH` request for a Blueprint. 
 
-`ss-unstar`
+```
+ss-unstar
 
-`ss-anchor`
+ss-anchorss-thumbnails
 
-`ss-thumbnails`
+ss-twodie
 
-`ss-twodie`
+ss-quote
 
-`ss-quote`
+ss-send
 
-`ss-send`
+ss-umbrella
 
-`ss-umbrella`
+ss-fax
 
-`ss-fax`
+ss-bone
 
-`ss-bone`
+ss-trash
 
-`ss-trash`
+ss-link
 
-`ss-link`
+ss-paint
 
-`ss-paint`
+ss-lowvolume
 
-`ss-lowvolume`
+ss-key
 
-`ss-key`
+ss-searchfile
 
-`ss-searchfile`
+ss-car
 
-`ss-car`
+ss-code
 
-`ss-code`
+ss-addressbook
 
-`ss-addressbook`
+ss-uploadfolder
 
-`ss-uploadfolder`
+ss-tooth
 
-`ss-tooth`
+ss-puzzle
 
-`ss-puzzle`
+ss-keyboardup
 
-`ss-keyboardup`
+ss-ban
 
-`ss-ban`
+ss-lock
 
-`ss-lock`
+ss-bookmark
 
-`ss-bookmark`
+ss-down
 
-`ss-down`
+ss-refresh
 
-`ss-refresh`
+ss-activity
 
-`ss-activity`
+ss-disc
 
-`ss-disc`
+ss-fastforward
 
-`ss-fastforward`
+ss-store
 
-`ss-store`
+ss-print
 
-`ss-print`
+ss-surprise
 
-`ss-surprise`
+ss-creditcard
 
-`ss-creditcard`
+ss-check
 
-`ss-check`
+ss-mug
 
-`ss-mug`
+ss-downloadcloud
 
-`ss-downloadcloud`
+ss-users
 
-`ss-users`
+ss-writingdisabled
 
-`ss-writingdisabled`
+ss-lodging
 
-`ss-lodging`
+ss-airplay
 
-`ss-airplay`
+ss-smile
 
-`ss-smile`
+ss-picture
 
-`ss-picture`
+ss-skipback
 
-`ss-skipback`
+ss-femaleuser
 
-`ss-femaleuser`
+ss-settings
 
-`ss-settings`
+ss-piechart
 
-`ss-piechart`
+ss-alert
 
-`ss-alert`
+ss-cart
 
-`ss-cart`
+ss-toolbox
 
-`ss-toolbox`
+ss-outbox
 
-`ss-outbox`
+ss-newspaper
 
-`ss-newspaper`
+ss-viewdisabled
 
-`ss-viewdisabled`
+ss-camera
 
-`ss-camera`
+ss-partlycloudy
 
-`ss-partlycloudy`
+ss-unheart
 
-`ss-unheart`
+ss-plane
 
-`ss-plane`
+ss-chat
 
-`ss-chat`
+ss-utensils
 
-`ss-utensils`
+ss-alarmclock
 
-`ss-alarmclock`
+ss-burger
 
-`ss-burger`
+ss-write
 
-`ss-write`
+ss-navigate
 
-`ss-navigate`
+ss-sync
 
-`ss-sync`
+ss-notificationsdisabled
 
-`ss-notificationsdisabled`
+ss-rewind
 
-`ss-rewind`
+ss-compose
 
-`ss-compose`
+ss-dashboard
 
-`ss-dashboard`
+ss-checkitem
 
-`ss-checkitem`
+ss-battery
 
-`ss-battery`
+ss-search
 
-`ss-search`
+ss-star
 
-`ss-star`
+ss-calculator
 
-`ss-calculator`
+ss-picnictable
 
-`ss-picnictable`
+ss-magnet
 
-`ss-magnet`
+ss-fourdie
 
-`ss-fourdie`
+ss-calendar
 
-`ss-calendar`
+ss-shoppingbag
 
-`ss-shoppingbag`
+ss-buildings
 
-`ss-buildings`
+ss-calculate
 
-`ss-calculate`
+ss-phone
 
-`ss-phone`
+ss-mutevolume
 
-`ss-mutevolume`
+ss-flashoff
 
-`ss-flashoff`
+ss-film
 
-`ss-film`
+ss-pointright
 
-`ss-pointright`
+ss-downright
 
-`ss-downright`
+ss-flashlight
 
-`ss-flashlight`
+ss-loading
 
-`ss-loading`
+ss-pixels
 
-`ss-pixels`
+ss-user
 
-`ss-user`
+ss-globe
 
-`ss-globe`
+ss-window
 
-`ss-window`
+ss-chickenleg
 
-`ss-chickenleg`
+ss-record
 
-`ss-record`
+ss-up
 
-`ss-up`
+ss-coffee
 
-`ss-coffee`
+ss-emptybattery
 
-`ss-emptybattery`
+ss-crescentmoon
 
-`ss-crescentmoon`
+ss-mic
 
-`ss-mic`
+ss-bus
 
-`ss-bus`
+ss-paintedit
 
-`ss-paintedit`
+ss-tv
 
-`ss-tv`
+ss-list
 
-`ss-list`
+ss-home
 
-`ss-home`
+ss-counterclockwise
 
-`ss-counterclockwise`
+ss-files
 
-`ss-files`
+ss-rows
 
-`ss-rows`
+ss-lamp
 
-`ss-lamp`
+ss-info
 
-`ss-info`
+ss-desktop
 
-`ss-desktop`
+ss-lowbattery
 
-`ss-lowbattery`
+ss-theatre
 
-`ss-theatre`
+ss-upload
 
-`ss-upload`
+ss-grid
 
-`ss-grid`
+ss-upleft
 
-`ss-upleft`
+ss-clipboard
 
-`ss-clipboard`
+ss-headphones
 
-`ss-headphones`
+ss-redirect
 
-`ss-redirect`
+ss-radio
 
-`ss-radio`
+ss-typewriter
 
-`ss-typewriter`
+ss-move
 
-`ss-move`
+ss-inbox
 
-`ss-inbox`
+ss-right
 
-`ss-right`
+ss-crop
 
-`ss-crop`
+ss-backspace
 
-`ss-backspace`
+ss-mediumbattery
 
-`ss-mediumbattery`
+ss-expand
 
-`ss-expand`
+ss-scaleup
 
-`ss-scaleup`
+ss-tag
 
-`ss-tag`
+ss-pictures
 
-`ss-pictures`
+ss-laptop
 
-`ss-laptop`
+ss-ghost
 
-`ss-ghost`
+ss-compass
 
-`ss-compass`
+ss-threedie
 
-`ss-threedie`
+ss-volume
 
-`ss-volume`
+ss-floppydisk
 
-`ss-floppydisk`
+ss-toggles
 
-`ss-toggles`
+ss-pencilbrushpen
 
-`ss-pencilbrushpen`
+ss-lifepreserver
 
-`ss-lifepreserver`
+ss-additem
 
-`ss-additem`
+ss-highvolume
 
-`ss-highvolume`
+ss-attach
 
-`ss-attach`
+ss-transfer
 
-`ss-transfer`
+ss-tablet
 
-`ss-tablet`
+ss-location
 
-`ss-location`
+ss-navigateup
 
-`ss-navigateup`
+ss-ruler
 
-`ss-ruler`
+ss-phonedisabled
 
-`ss-phonedisabled`
+ss-barchart
 
-`ss-barchart`
+ss-filecabinet
 
-`ss-filecabinet`
+ss-downloadfolder
 
-`ss-downloadfolder`
+ss-unlock
 
-`ss-unlock`
+ss-stopwatch
 
-`ss-stopwatch`
+ss-tree
 
-`ss-tree`
+ss-paperbag
 
-`ss-paperbag`
+ss-plus
 
-`ss-plus`
+ss-train
 
-`ss-train`
+ss-dislike
 
-`ss-dislike`
+ss-highbattery
 
-`ss-highbattery`
+ss-upright
 
-`ss-upright`
+ss-pushpin
 
-`ss-pushpin`
+ss-clock
 
-`ss-clock`
+ss-navigatedown
 
-`ss-navigatedown`
+ss-presentation
 
-`ss-presentation`
+ss-mailbox
 
-`ss-mailbox`
+ss-flatscreen
 
-`ss-flatscreen`
+ss-voicemail
 
-`ss-voicemail`
+ss-target
 
-`ss-target`
+ss-lightbulb
 
-`ss-lightbulb`
+ss-heart
 
-`ss-heart`
+ss-tea
 
-`ss-tea`
+ss-cloud
 
-`ss-cloud`
+ss-plug
 
-`ss-plug`
+ss-flashlighton
 
-`ss-flashlighton`
+ss-like
 
-`ss-like`
+ss-play
 
-`ss-play`
+ss-fish
 
-`ss-fish`
+ss-dial
 
-`ss-dial`
+ss-wineglass
 
-`ss-wineglass`
+ss-share
 
-`ss-share`
+ss-gridlines
 
-`ss-gridlines`
+ss-box
 
-`ss-box`
+ss-clapboard
 
-`ss-clapboard`
+ss-pause
 
-`ss-pause`
+ss-fivedie
 
-`ss-fivedie`
+ss-caution
 
-`ss-caution`
+ss-contacts
 
-`ss-contacts`
+ss-notebook
 
-`ss-notebook`
+ss-cell
 
-`ss-cell`
+ss-folder
 
-`ss-folder`
+ss-fence
 
-`ss-fence`
+ss-action
 
-`ss-action`
+ss-robot
 
-`ss-robot`
+ss-bird
 
-`ss-bird`
+ss-help
 
-`ss-help`
+ss-left
 
-`ss-left`
+ss-binoculars
 
-`ss-binoculars`
+ss-inboxes
 
-`ss-inboxes`
+ss-ellipsis
 
-`ss-ellipsis`
+ss-map
 
-`ss-map`
+ss-batterydisabled
 
-`ss-batterydisabled`
+ss-textchat
 
-`ss-textchat`
+ss-droplet
 
-`ss-droplet`
+ss-mail
 
-`ss-mail`
+ss-keyboard
 
-`ss-keyboard`
+ss-pointdown
 
-`ss-pointdown`
+ss-books
 
-`ss-books`
+ss-filter
 
-`ss-filter`
+ss-birdhouse
 
-`ss-birdhouse`
+ss-uploadcloud
 
-`ss-uploadcloud`
+ss-shredder
 
-`ss-shredder`
+ss-sixdie
 
-`ss-sixdie`
+ss-contract
 
-`ss-contract`
+ss-signpost
 
-`ss-signpost`
+ss-notifications
 
-`ss-notifications`
+ss-outlet
 
-`ss-outlet`
+ss-cut
 
-`ss-cut`
+ss-hyphen
 
-`ss-hyphen`
+ss-replay
 
-`ss-replay`
+ss-wifi
 
-`ss-wifi`
+ss-flask
 
-`ss-flask`
+ss-file
 
-`ss-file`
+ss-paintdisabled
 
-`ss-paintdisabled`
+ss-wrench
 
-`ss-wrench`
+ss-sun
 
-`ss-sun`
+ss-bike
 
-`ss-bike`
+ss-downleft
 
-`ss-downleft`
+ss-eject
 
-`ss-eject`
+ss-navigateright
 
-`ss-navigateright`
+ss-bank
 
-`ss-bank`
+ss-banknote
 
-`ss-banknote`
+ss-crosshair
 
-`ss-crosshair`
+ss-view
 
-`ss-view`
+ss-pointleft
 
-`ss-pointleft`
+ss-ellipsischat
 
-`ss-ellipsischat`
+ss-paperairplane
 
-`ss-paperairplane`
+ss-pin
 
-`ss-pin`
+ss-stop
 
-`ss-stop`
+ss-skipforward
 
-`ss-skipforward`
+ss-onedie
 
-`ss-onedie`
+ss-taxi
 
-`ss-taxi`
+ss-rocket
 
-`ss-rocket`
+ss-briefcase
 
-`ss-briefcase`
+ss-video
 
-`ss-video`
+ss-scaledown
 
-`ss-scaledown`
+ss-pointup
 
-`ss-pointup`
+ss-columns
 
-`ss-columns`
+ss-sample
 
-`ss-sample`
+ss-zoomin
 
-`ss-zoomin`
+ss-download
 
-`ss-download`
+ss-flash
 
-`ss-flash`
+ss-zoomout
 
-`ss-zoomout`
+ss-flag
 
-`ss-flag`
+ss-navigateleft
 
-`ss-navigateleft`
+ss-cursor
 
-`ss-cursor`
+ss-delete
 
-`ss-delete`
+ss-music
 
-`ss-music`
+ss-truck
 
-`ss-truck`
+ss-keyboarddown
 
-`ss-keyboarddown`
+ss-menu
 
-`ss-menu`
+ss-paintroller
+```
 
-`ss-paintroller`
+
